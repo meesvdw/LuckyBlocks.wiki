@@ -1,0 +1,59 @@
+### Configuration
+# Since the 3.0 update it became possible to edit the suprices! In this tutorial I will show you what everything mean an how it does work!
+
+***
+
+## Types
+# There are an couple of suprice types! Here is an little description of them all!
+* **squid** _ Spawns some squids_
+* **creeper** _ Spawns some creeper_
+* **explode** _ Creates an explosion_
+* **anvil** _ Spawns an anvil trap_
+* **tree** _ Generates an tree_
+* **explode** _ Creates an explosion_
+* **arrow** _ Creates an arrow explosion_
+* **books** _ Spawns some enchanted books_
+* **items** _ Spawns items! Read "Items"_
+
+***
+
+## Items
+# It is possible to drop some items, the items are configurable in the config. You can add your item id's to the list, set the amount an then the items will drop!
+`    type: 'items'
+    itemcount: 6
+    items:
+    - 5
+    - 1`
+_This will spawn 6 stones and 6 wooden planks_
+
+***
+
+## Changes
+# For each suprice there is an change to get activated! Right now you can't edit the changes to getting an price! The changes right now are:
+* _All the suprices from 1 to 8_ **10%**
+* _All the suprices from 9 to 12_ **8%**
+# The suprices from 9 to 12 are more rare then that from 1 to 8!
+
+***
+
+## ChangeLog
+# Version 2.1 [Download]([Download](http://dev.bukkit.org/bukkit-plugins/luckyblocks/files/6-lucky-blocks_v2-1/))
+**+** _Added McStats Metrics_
+
+# Version 2.0 [Download]([Download](http://dev.bukkit.org/bukkit-plugins/luckyblocks/files/5-lucky-blocks-v2-0/))
+**~** _Fixed A Big With Tree Suprice_
+
+# Version 1.3 [Download]([Download](http://dev.bukkit.org/bukkit-plugins/luckyblocks/files/4-lucky-blocks-v1-3/))
+**+** _Added the ability to add item data value's!_
+**~** _Fixed Some More Bugs_
+
+# Version 1.2 [Download]([Download](http://dev.bukkit.org/bukkit-plugins/luckyblocks/files/3-lucky-blocks-v1-2/))
+**~** _Fixed Some Bugs_
+**-** _Disabled API for now!_
+
+# Version 1.1 [Download]([Download](http://dev.bukkit.org/bukkit-plugins/luckyblocks/files/2-lucky-blocks-v1-1/))
+**+** _Added API_
+
+# Version 1.0 [Download]([Download](http://dev.bukkit.org/bukkit-plugins/luckyblocks/files/1-lucky-blocks-v1-0/))
+**+** _Added luckyblock_
+**+** _Added crafting recipe_
