@@ -1,4 +1,3 @@
-### Configuration
 Since the 3.0 update it became possible to edit the suprices! In this tutorial I will show you what everything mean an how it does work!
 
 
