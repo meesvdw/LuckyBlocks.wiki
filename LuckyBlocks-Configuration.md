@@ -26,6 +26,9 @@ It is possible to drop some items, the items are configurable in the config. You
 
 
 ## ChangeLog
+Version 3.0 [Download]([Download](http://dev.bukkit.org/bukkit-plugins/luckyblocks/files/7-lucky-blocks-v3-0/))
+**+** _Added Custom Suprices!_
+
 Version 2.1 [Download]([Download](http://dev.bukkit.org/bukkit-plugins/luckyblocks/files/6-lucky-blocks_v2-1/))
 **+** _Added McStats Metrics_
 
