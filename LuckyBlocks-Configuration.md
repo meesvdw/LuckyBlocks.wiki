@@ -22,7 +22,7 @@ It is possible to drop some items, the items are configurable in the config. You
 **For each suprice there is an change to get activated! Right now you can't edit the changes to getting an price! The changes right now are:**
 * _All the suprices from 1 to 8_ **10%**
 * _All the suprices from 9 to 12_ **8%**
-# The suprices from 9 to 12 are more rare then that from 1 to 8!
+**The suprices from 9 to 12 are more rare then that from 1 to 8!**
 
 
 ## ChangeLog
