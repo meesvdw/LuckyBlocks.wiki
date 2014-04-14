@@ -1,7 +1,6 @@
 ### Configuration
 Since the 3.0 update it became possible to edit the suprices! In this tutorial I will show you what everything mean an how it does work!
 
-***
 
 ## Types
 **There are an couple of suprice types! Here is an little description of them all!**
@@ -15,18 +14,10 @@ Since the 3.0 update it became possible to edit the suprices! In this tutorial I
 * **books** _ Spawns some enchanted books_
 * **items** _ Spawns items! Read "Items"_
 
-***
 
 ## Items
 It is possible to drop some items, the items are configurable in the config. You can add your item id's to the list, set the amount an then the items will drop!
-`type: 'items'`
-`itemcount: 6`
-`items:`
-`- 5`
-`- 1`
-_This will spawn 6 stones and 6 wooden planks_
 
-***
 
 ## Changes
 **For each suprice there is an change to get activated! Right now you can't edit the changes to getting an price! The changes right now are:**
@@ -34,7 +25,6 @@ _This will spawn 6 stones and 6 wooden planks_
 * _All the suprices from 9 to 12_ **8%**
 # The suprices from 9 to 12 are more rare then that from 1 to 8!
 
-***
 
 ## ChangeLog
 Version 2.1 [Download]([Download](http://dev.bukkit.org/bukkit-plugins/luckyblocks/files/6-lucky-blocks_v2-1/))
