@@ -3,15 +3,15 @@ Since the 3.0 update it became possible to edit the suprices! In this tutorial I
 
 ## Types
 **There are an couple of suprice types! Here is an little description of them all!**
-* **squid** _ Spawns some squids_
-* **creeper** _ Spawns some creeper_
-* **explode** _ Creates an explosion_
-* **anvil** _ Spawns an anvil trap_
-* **tree** _ Generates an tree_
-* **explode** _ Creates an explosion_
-* **arrow** _ Creates an arrow explosion_
-* **books** _ Spawns some enchanted books_
-* **items** _ Spawns items! Read "Items"_
+* **squid** _Spawns some squids_
+* **creeper** _Spawns some creeper_
+* **explode** _Creates an explosion_
+* **anvil** _Spawns an anvil trap_
+* **tree** _Generates an tree_
+* **explode** _Creates an explosion_
+* **arrow** _Creates an arrow explosion_
+* **books** _Spawns some enchanted books_
+* **items** _Spawns items! Read "Items"_
 
 
 ## Items
