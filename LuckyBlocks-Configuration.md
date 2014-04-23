@@ -12,6 +12,7 @@ Since the 3.0 update it became possible to edit the suprices! In this tutorial I
 * **arrow** _Creates an arrow explosion_
 * **books** _Spawns some enchanted books_
 * **items** _Spawns items! Read "Items"_
+* **pig** _Spawns the Lucky Pig_
 
 
 ## Items
