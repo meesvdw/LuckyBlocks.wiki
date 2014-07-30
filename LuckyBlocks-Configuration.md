@@ -2,7 +2,7 @@ Since the 3.0 update it became possible to edit the suprices! In this tutorial I
 
 
 ## Types
-**There are an couple of suprice types! Here is an little description of them all!**
+**There are an couple of surprise types! Here is an little description of them all!**
 * **squid** _Spawns some squids_
 * **creeper** _Spawns some creeper_
 * **explode** _Creates an explosion_
