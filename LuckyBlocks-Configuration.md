@@ -13,10 +13,15 @@ Since the 3.0 update it became possible to edit the suprices! In this tutorial I
 * **books** _Spawns some enchanted books_
 * **items** _Spawns items! Read "Items"_
 * **pig** _Spawns the Lucky Pig_
+* **command** _Runs an list of commands as console or player! Check 'Commands' for more info!_
 
 
 ## Items
 It is possible to drop some items, the items are configurable in the config. You can add your item id's to the list, set the amount an then the items will drop!
+
+
+## Commands
+Your able to let your server or player run an command when mining an LuckyBlock! When you want to use this function you have to set the surprise type to 'Command'! If you want to run admin command you need to set the executer to 'console'! For using commands that also players can do, you need to set it to 'player'! To add commands you simply add them to the command list! For an players variable you need to use '$p'! So if you want to kick an player if he get the command surprise when he mined the block, you need to set the executer to 'console' and you need to add '/kick $p' to the command list!
 
 
 ## Changes
