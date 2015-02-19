@@ -14,7 +14,7 @@ Since the 3.0 update it became possible to edit the suprices! In this tutorial I
 * **items** _Spawns items! Read "Items"_
 * **pig** _Spawns the Lucky Pig_
 * **command** _Runs an list of commands as console or player! Check 'Commands' for more info!_
-* **slime** _Launches you up in to the air and bounces you on the group!_
+* **slime** _Launches you up in to the air and bounces you on the ground! (Only works in 1.8+ and with LuckyBlock 7.0)_
 * **firework** _Starts an awesome little firework show._
 
 
